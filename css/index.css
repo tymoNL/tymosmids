@@ -87,4 +87,8 @@ h3 {
     padding: 1rem;
     margin-bottom: 1rem;
     border-radius: 4px;
+
+    &.show {
+        display: block;
+    }
 }
