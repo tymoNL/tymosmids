@@ -2,23 +2,205 @@
 <html lang="nl">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tymosmids</title>
-    <link rel="stylesheet" href="global.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tymo Smids - CV & Portfolio</title>
+
+    <!-- Google Fonts (optioneel, voor een modern lettertype) -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/header-footer.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <!-- Voeg een aparte stylesheet toe voor de index als je wilt -->
+    <link rel="stylesheet" href="css/index.css" />
+
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
     <header>
-        <h1>Welkom op mijn voorbeeldpagina</h1>
+        <div class="container">
+            <h1>Tymo Smids</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#over-mij">Over mij</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <p>Dit is een eenvoudige HTML-pagina met een gekoppeld CSS-bestand voor opmaak.</p>
+        <div class="container">
+            <!-- Hero sectie -->
+            <section class="hero">
+                <h2>Frontend Developer & Game Development Student</h2>
+                <p>Passie voor code, design en strategische games.</p>
+                <a href="#contact" class="button">Neem contact op</a>
+            </section>
+
+            <!-- Over mij -->
+            <section id="over-mij" class="section">
+                <h2>Over mij</h2>
+                <div class="grid-2">
+                    <div>
+                        <h3>Persoonlijke gegevens</h3>
+                        <ul class="cv-list">
+                            <li><strong>Naam:</strong> Tymo Smids</li>
+                            <li><strong>Adres:</strong> Dorpsstraat 172, 1713 HN Obdam</li>
+                            <li><strong>Geboortedatum:</strong> 19-03-2003</li>
+                            <li><strong>E-mail:</strong> <a href="mailto:tymosmids@gmail.com">tymosmids@gmail.com</a>
+                            </li>
+                            <li><strong>Telefoon:</strong> 072-5719945 / 06-28406999</li>
+                            <li><strong>Nationaliteit:</strong> Nederlands</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Opleiding</h3>
+                        <ul class="cv-list">
+                            <li><strong>Hogeschool van Amsterdam</strong> (HBO niveau 6) – ICT Game
+                                Development<br><em>2022 – heden</em></li>
+                            <li><strong>Regio College Zaandam</strong> (MBO niveau 4) –
+                                Applicatieontwikkelaar<br><em>2019 – 2022 (diploma behaald)</em></li>
+                            <li><strong>VMBO KB</strong> – Trinitas College Johannes Bosco, Heerhugowaard<br><em>2015 –
+                                    2019</em></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Werkervaring</h3>
+                <ul class="cv-list">
+                    <li><strong>IB-vision, Heerhugowaard</strong> – Frontend Developer<br><em>Februari 2022 – heden</em>
+                    </li>
+                    <li><strong>Stage Jan Aerentz, Alkmaar</strong><br><em>Oktober 2021 – februari 2022</em></li>
+                    <li><strong>Stage Qubics, Haarlem</strong><br><em>September 2020 – februari 2021</em></li>
+                    <li><strong>Stage Blue ICT, Zwaag</strong><br><em>April 2020 – augustus 2020</em></li>
+                    <li><strong>Stage Elektrodata, Heerhugowaard</strong><br><em>Oktober 2018</em></li>
+                </ul>
+
+                <h3>Taal- en ICT-vaardigheden</h3>
+                <div class="grid-2">
+                    <div>
+                        <p><strong>Talen:</strong> Nederlands (moedertaal), Engels</p>
+                        <p><strong>Programmeertalen:</strong> HTML, CSS, XML, XSLT, XPath, PHP, SQL, jQuery, JavaScript,
+                            C#</p>
+                    </div>
+                    <div>
+                        <p><strong>Soft skills:</strong> Creativiteit, Flexibiliteit, Oplossingsgericht, Samenwerken</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hobby's -->
+            <section class="section hobbies">
+                <h2>Hobby’s</h2>
+                <div class="grid-3">
+                    <div class="hobby-card">
+                        <h3>⚾ Honkbal</h3>
+                        <p>Senioren overgangsklasse Sparks, topklasse Herons, Little League, U21 1e klasse Nederland.
+                        </p>
+                    </div>
+                    <div class="hobby-card">
+                        <h3>🎮 Gamen</h3>
+                        <p>Strategische spellen, Karten.</p>
+                    </div>
+                    <div class="hobby-card">
+                        <h3>♟️ Dammen</h3>
+                        <p>NH kampioen individueel 2014, diverse finales schooldammen, 3e plaats jeugd SNA, meerdere
+                            KNDB-toernooien (diverse prijzen).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Portfolio -->
+            <section id="portfolio" class="section">
+                <h2>Portfolio</h2>
+                <div class="grid-4">
+                    <a href="https://www.scibu.com/" target="_blank" class="portfolio-card">
+                        <h3>Scibu</h3>
+                        <p>Voorbeeldproject bij IB-vision.</p>
+                    </a>
+                    <a href="https://gitlab.fdmci.hva.nl/" target="_blank" class="portfolio-card">
+                        <h3>HvA GitLab</h3>
+                        <p>Schoolprojecten Game Development.</p>
+                    </a>
+                    <a href="https://github.com/tymoNL/" target="_blank" class="portfolio-card">
+                        <h3>GitHub</h3>
+                        <p>Eigen projecten.</p>
+                    </a>
+                    <a href="https://tymo.local.ibvision.nl/" target="_blank" class="portfolio-card">
+                        <h3>Persoonlijke demo</h3>
+                        <p>Lokale demo-omgeving IB-vision.</p>
+                    </a>
+                </div>
+                <p class="center"><em>Meer projecten op aanvraag beschikbaar.</em></p>
+            </section>
+
+            <!-- Referenties -->
+            <section class="section references">
+                <h2>Referenties</h2>
+                <div class="grid-2">
+                    <div>
+                        <p><strong>Jan Aerentz – Rogier de Wit</strong><br><a
+                                href="mailto:rdewit@jamail.nl">rdewit@jamail.nl</a></p>
+                    </div>
+                    <div>
+                        <p><strong>IB-vision – Ike van Heiligenberg</strong><br><a
+                                href="mailto:ike@ib-vision.nl">ike@ib-vision.nl</a></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact" class="section contact">
+                <h2>Contact</h2>
+
+                <div id="successMessage" class="success-message">
+                    ✅ Uw bericht is succesvol verzonden!
+                </div>
+
+                <form action="index.html?cfrm=send" method="POST" class="contact-form" netlify>
+                    <label for="name">Naam</label>
+                    <input type="text" id="name" name="name" required />
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="_replyto" required />
+
+                    <label for="message">Bericht</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button type="submit" class="button">Verstuur</button>
+                </form>
+                <p class="center">Of mail direct naar <a href="mailto:tymosmids@gmail.com">tymosmids@gmail.com</a></p>
+            </section>
+        </div>
     </main>
 
     <footer>
-        <p>&copy; 2024 Mijn Website</p>
+        <div class="container">
+            <p>© <span id="year"></span> Tymo Smids – Alle rechten voorbehouden</p>
+        </div>
     </footer>
+
+    <script>
+        // Automatisch jaartal updaten
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get("cfrm") === "send") {
+                const msg = document.getElementById("successMessage");
+                if (msg) {
+                    msg.classList.add("show");
+                    // Optional: hide again after 5 seconds
+                    setTimeout(() => msg.classList.remove("show"), 5000);
+                }
+            }
+        });
+    </script>
 </body>
+
 </html>
